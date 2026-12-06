@@ -9,7 +9,7 @@
         - put weapons in a localStorage array for easy 
           - try get them back with hydrate weapons at a later time
     - add switchHero
-
+[] battle
 
 
 
