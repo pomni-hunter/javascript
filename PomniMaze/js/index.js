@@ -48,7 +48,7 @@ let letsGoButton = document.querySelector("#lets-go-button");
 
 let doIt = document.querySelector("#do-it");
 let doItTimes = document.querySelector("#do-it-times");
-let pomni = document.querySelector("#pomni-logo2");
+let pomni_logo = document.querySelector("#pomni-logo2");
 let caine = document.querySelector("#caine-logo");
 let timer = document.querySelector("#timer");
 
@@ -65,7 +65,7 @@ resetButton.addEventListener('click', (button) => {
     doItTimes.textContent = ""
     doItText = "";
     doItTimesText = "";
-    pomni.src = "images/pomni_02.png";
+    pomni_logo.src = "images/pomni_02.png";
     timer.textContent = timerTime;
     stopTimer();
 });
@@ -77,7 +77,7 @@ letsGoButton.addEventListener('click', (button) => {
     }
     doIt.textContent = doItText;
     doItTimes.textContent = doItTimesText;
-    pomni.src = "images/pomni_01.png";
+    pomni_logo.src = "images/pomni_01.png";
     startTimer(timerTime);
 });
 

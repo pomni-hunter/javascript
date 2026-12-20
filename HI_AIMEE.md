@@ -123,3 +123,7 @@ What do you want to eat at the Christmas Market?
 What do you want to ask Santa for Christmas?
 
 > I want to ask The Amazing Digital Circus dolls to Santa for Christmas!
+
+What was your favorite magic trick?
+
+> 
